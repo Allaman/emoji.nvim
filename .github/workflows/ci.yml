@@ -34,7 +34,7 @@ jobs:
         uses: kdheepak/panvimdoc@main
         with:
           vimdoc: emoji.nvim
-          version: "Neovim >= 0.9.0"
+          version: "Neovim >= 0.10.0"
           demojify: true
           treesitter: true
       - name: Push changes

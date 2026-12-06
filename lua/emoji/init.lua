@@ -6,8 +6,8 @@ local ui = require("emoji.ui")
 local Main = {}
 
 function Main.setup(opts)
-  if not utils.is_neovim_version_satisfied(9) then
-    utils.error("Emoji needs Neovim >= 0.9.0")
+  if not utils.is_neovim_version_satisfied(10) then
+    utils.error("Emoji needs Neovim >= 0.10.0")
     return
   end
   config.setup(opts)

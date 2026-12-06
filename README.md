@@ -70,6 +70,8 @@ Please note that I use [dressing.nvim](https://github.com/stevearc/dressing.nvim
 
 ## 🔧 Installation
 
+Requires Neovim >= 0.10.0.
+
 With [Lazy.nvim](https://github.com/folke/lazy.nvim):
 
 ```lua
