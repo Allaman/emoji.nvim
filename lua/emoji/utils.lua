@@ -100,6 +100,10 @@ M.insert_string_at_current_cursor = function(text)
   local row, col = cursor[1], cursor[2]
   row = row - 1 -- Adjust because Lua is 1-indexed but Neovim API expects 0-indexed
   vim.api.nvim_buf_set_text(buf, row, col, row, col, { text })
+  -- in insert mode, continue typing after the inserted text
+  if vim.api.nvim_get_mode().mode == "i" then
+    vim.api.nvim_win_set_cursor(0, { row + 1, col + #text })
+  end
 end
 
 M.create_emoji_options = function(data)
