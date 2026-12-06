@@ -177,6 +177,11 @@ emoji.nvim provides `<Plug>` mappings for normal and insert mode:
 ```lua
 vim.keymap.set({ "n", "i" }, "<C-g>e", "<Plug>(EmojiInsert)")
 ```
+
+### Health check
+
+Run `:checkhealth emoji` to verify the data files and optional integrations.
+
 ## 💡 Similar plugins and inspiration
 
 - [cmp-emoji](https://github.com/hrsh7th/cmp-emoji)
