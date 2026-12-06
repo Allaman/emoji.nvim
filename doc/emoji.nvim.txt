@@ -76,6 +76,20 @@ With Lazy.nvim <https://github.com/folke/lazy.nvim>:
     }
 <
 
+With |vim.pack| (Neovim >= 0.12):
+
+>lua
+    vim.pack.add({
+      -- optionally pin to a version with `version = vim.version.range("6")`
+      { src = "https://github.com/allaman/emoji.nvim" },
+    })
+
+    -- only needed to change the defaults, e.g. to enable the nvim-cmp integration
+    require("emoji").setup({
+      enable_cmp_integration = true,
+    })
+<
+
 For nvim-cmp integration add `emoji` to your list of sources:
 
 >lua
@@ -158,6 +172,12 @@ emoji.nvim provides `<Plug>` mappings for normal and insert mode:
 HEALTH CHECK ~
 
 Run `:checkhealth emoji` to verify the data files and optional integrations.
+
+
+DISABLE THE PLUGIN ~
+
+Set `vim.g.loaded_emoji = true` before plugins are loaded to prevent emoji.nvim
+from defining its command and mappings.
 
 
 SIMILAR PLUGINS AND INSPIRATION   *emoji.nvim-similar-plugins-and-inspiration*
