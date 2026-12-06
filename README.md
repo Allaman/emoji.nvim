@@ -87,9 +87,10 @@ With [Lazy.nvim](https://github.com/folke/lazy.nvim):
   opts = {
     -- default is false, also needed for blink.cmp integration!
     enable_cmp_integration = true,
-    -- optional if your plugin installation directory
-    -- is not vim.fn.stdpath("data") .. "/lazy/
-    plugin_path = vim.fn.expand("$HOME/plugins/"),
+    -- optional, the plugin finds its own installation directory.
+    -- Only set this to load the data from another emoji.nvim checkout
+    -- (expects <plugin_path>/emoji.nvim/lua/data/)
+    -- plugin_path = vim.fn.expand("$HOME/plugins/"),
   },
   config = function(_, opts)
     require("emoji").setup(opts)

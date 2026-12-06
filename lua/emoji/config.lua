@@ -2,17 +2,16 @@ local M = {}
 
 ---@class EmojiConfig
 ---@field enable_cmp_integration? boolean
----@field plugin_path? string
+---@field plugin_path? string overrides the auto-detected location, expects <plugin_path>/emoji.nvim/lua/data/
 
 ---@type EmojiConfig
 M.options = {
   enable_cmp_integration = false,
-  plugin_path = vim.fn.stdpath("data") .. "/lazy/",
 }
 
 M.paths = {
-  emoji = "emoji.nvim/lua/data/emojis.json",
-  kaomoji = "emoji.nvim/lua/data/kaomojis.json",
+  emoji = "lua/data/emojis.json",
+  kaomoji = "lua/data/kaomojis.json",
 }
 
 ---@param options? EmojiConfig

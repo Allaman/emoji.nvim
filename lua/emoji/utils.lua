@@ -128,16 +128,23 @@ M.create_kaomoji_options = function(data)
   return options
 end
 
-M.get_emoji_data_path = function()
+-- this file lives at <plugin root>/lua/emoji/utils.lua
+local plugin_root = vim.fn.fnamemodify(debug.getinfo(1, "S").source:sub(2), ":p:h:h:h")
+
+local function data_path(relative_path)
   local plugin_path = require("emoji.config").options.plugin_path
-  local emoji_path = require("emoji.config").paths.emoji
-  return vim.fs.joinpath(plugin_path, emoji_path)
+  if plugin_path then
+    return vim.fs.joinpath(plugin_path, "emoji.nvim", relative_path)
+  end
+  return vim.fs.joinpath(plugin_root, relative_path)
+end
+
+M.get_emoji_data_path = function()
+  return data_path(require("emoji.config").paths.emoji)
 end
 
 M.get_kaomoji_data_path = function()
-  local plugin_path = require("emoji.config").options.plugin_path
-  local kaomoji_path = require("emoji.config").paths.kaomoji
-  return vim.fs.joinpath(plugin_path, kaomoji_path)
+  return data_path(require("emoji.config").paths.kaomoji)
 end
 
 return M
