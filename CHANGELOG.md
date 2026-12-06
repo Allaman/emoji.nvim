@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.1.0](https://github.com/Allaman/emoji.nvim/compare/v7.0.0...v7.1.0) (2026-12-06)
+
+
+### Features
+
+* Add a plugin disable toggle ([a42495f](https://github.com/Allaman/emoji.nvim/commit/a42495ffd56ded4be4c67ba87a391b80ca94a1dc))
+
 ## [7.0.0](https://github.com/Allaman/emoji.nvim/compare/v6.3.0...v7.0.0) (2026-12-06)
 
 
