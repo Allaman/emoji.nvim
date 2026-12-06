@@ -182,6 +182,10 @@ vim.keymap.set({ "n", "i" }, "<C-g>e", "<Plug>(EmojiInsert)")
 
 Run `:checkhealth emoji` to verify the data files and optional integrations.
 
+### Disable the plugin
+
+Set `vim.g.loaded_emoji = true` before plugins are loaded to prevent emoji.nvim from defining its command and mappings.
+
 ## 💡 Similar plugins and inspiration
 
 - [cmp-emoji](https://github.com/hrsh7th/cmp-emoji)

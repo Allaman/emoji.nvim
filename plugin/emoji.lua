@@ -1,3 +1,8 @@
+if vim.g.loaded_emoji then
+  return
+end
+vim.g.loaded_emoji = true
+
 vim.api.nvim_create_user_command("Emoji", function(opts)
   if #opts.fargs == 0 then
     require("emoji").insert()
