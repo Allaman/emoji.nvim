@@ -1,5 +1,3 @@
-local utils = require("emoji.utils")
-
 vim.api.nvim_create_user_command("Emoji", function(opts)
   if #opts.fargs == 0 then
     require("emoji").insert()
@@ -17,7 +15,7 @@ vim.api.nvim_create_user_command("Emoji", function(opts)
   elseif subcommand == "kaomoji-by-group" then
     require("emoji").insert_kaomoji_by_group()
   else
-    utils.error("Unknown subcommand: " .. subcommand)
+    require("emoji.utils").error("Unknown subcommand: " .. subcommand)
   end
 end, {
   nargs = "*",
