@@ -104,6 +104,20 @@ With [Lazy.nvim](https://github.com/folke/lazy.nvim):
 }
 ```
 
+With [vim.pack](https://neovim.io/doc/user/pack.html#vim.pack) (Neovim >= 0.12):
+
+```lua
+vim.pack.add({
+  -- optionally pin to a version with `version = vim.version.range("6")`
+  { src = "https://github.com/allaman/emoji.nvim" },
+})
+
+-- only needed to change the defaults, e.g. to enable the nvim-cmp integration
+require("emoji").setup({
+  enable_cmp_integration = true,
+})
+```
+
 For nvim-cmp integration add `emoji` to your list of sources:
 
 ```lua
