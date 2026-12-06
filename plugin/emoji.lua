@@ -35,3 +35,16 @@ end, {
   end,
   desc = "Emoji.nvim",
 })
+
+local plug_mappings = {
+  ["<Plug>(EmojiInsert)"] = "insert",
+  ["<Plug>(EmojiInsertByGroup)"] = "insert_by_group",
+  ["<Plug>(KaomojiInsert)"] = "insert_kaomoji",
+  ["<Plug>(KaomojiInsertByGroup)"] = "insert_kaomoji_by_group",
+}
+
+for lhs, fn in pairs(plug_mappings) do
+  vim.keymap.set({ "n", "i" }, lhs, function()
+    require("emoji")[fn]()
+  end, { desc = "emoji.nvim: " .. fn })
+end

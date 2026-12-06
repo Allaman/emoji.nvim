@@ -163,10 +163,20 @@ blink.cmp integration:
 1. `:Emoji kaomoji` respective `lua require("emoji").insert_kaomoji()`
 2. `:Emoji kaomoji-by-group` respective `lua require("emoji").insert_kaomoji_by_group()`
 
-You can also create key bindings to your liking.
-
 Autocompletion in command mode is supported.
 
+### Key bindings
+
+emoji.nvim provides `<Plug>` mappings for normal and insert mode:
+
+- `<Plug>(EmojiInsert)`
+- `<Plug>(EmojiInsertByGroup)`
+- `<Plug>(KaomojiInsert)`
+- `<Plug>(KaomojiInsertByGroup)`
+
+```lua
+vim.keymap.set({ "n", "i" }, "<C-g>e", "<Plug>(EmojiInsert)")
+```
 ## 💡 Similar plugins and inspiration
 
 - [cmp-emoji](https://github.com/hrsh7th/cmp-emoji)
