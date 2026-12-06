@@ -1,5 +1,5 @@
 *emoji.nvim.txt*
-                          For Neovim >= 0.9.0    Last change: 2026 November 22
+                         For Neovim >= 0.10.0    Last change: 2026 December 06
 
 ==============================================================================
 Table of Contents                               *emoji.nvim-table-of-contents*
@@ -42,13 +42,14 @@ SCREENSHOTS                                           *emoji.nvim-screenshots*
 emojis via vim.uikaomojis via vim.uitelescope (emojis)cmp (emojis)
 INSTALLATION                                         *emoji.nvim-installation*
 
+Requires Neovim >= 0.10.0.
+
 With Lazy.nvim <https://github.com/folke/lazy.nvim>:
 
 >lua
     {
       "allaman/emoji.nvim",
       version = "1.0.0", -- optionally pin to a tag
-      ft = "markdown", -- adjust to your needs
       dependencies = {
         -- optional for nvim-cmp integration
         "hrsh7th/nvim-cmp",
@@ -60,9 +61,10 @@ With Lazy.nvim <https://github.com/folke/lazy.nvim>:
       opts = {
         -- default is false, also needed for blink.cmp integration!
         enable_cmp_integration = true,
-        -- optional if your plugin installation directory
-        -- is not vim.fn.stdpath("data") .. "/lazy/
-        plugin_path = vim.fn.expand("$HOME/plugins/"),
+        -- optional, the plugin finds its own installation directory.
+        -- Only set this to load the data from another emoji.nvim checkout
+        -- (expects <plugin_path>/emoji.nvim/lua/data/)
+        -- plugin_path = vim.fn.expand("$HOME/plugins/"),
       },
       config = function(_, opts)
         require("emoji").setup(opts)
@@ -136,9 +138,26 @@ KAOMOJIS ~
 1. `:Emoji kaomoji` respective `lua require("emoji").insert_kaomoji()`
 2. `:Emoji kaomoji-by-group` respective `lua require("emoji").insert_kaomoji_by_group()`
 
-You can also create key bindings to your liking.
-
 Autocompletion in command mode is supported.
+
+
+KEY BINDINGS ~
+
+emoji.nvim provides `<Plug>` mappings for normal and insert mode:
+
+- `<Plug>(EmojiInsert)`
+- `<Plug>(EmojiInsertByGroup)`
+- `<Plug>(KaomojiInsert)`
+- `<Plug>(KaomojiInsertByGroup)`
+
+>lua
+    vim.keymap.set({ "n", "i" }, "<C-g>e", "<Plug>(EmojiInsert)")
+<
+
+
+HEALTH CHECK ~
+
+Run `:checkhealth emoji` to verify the data files and optional integrations.
 
 
 SIMILAR PLUGINS AND INSPIRATION   *emoji.nvim-similar-plugins-and-inspiration*
