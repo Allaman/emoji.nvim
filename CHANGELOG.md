@@ -1,5 +1,26 @@
 # Changelog
 
+## [7.0.0](https://github.com/Allaman/emoji.nvim/compare/v6.3.0...v7.0.0) (2026-12-06)
+
+
+### ⚠ BREAKING CHANGES
+
+* Requires Neovim >=0.10
+
+### Features
+
+* Add &lt;plug&gt; mappings ([105822f](https://github.com/Allaman/emoji.nvim/commit/105822feaa41f482da8d5052ed59bc9583309665))
+* Add healtcheck ([65a4f41](https://github.com/Allaman/emoji.nvim/commit/65a4f41a5552d665d5fe27da02dc0a42f0db889a))
+* Add options validation ([af478c6](https://github.com/Allaman/emoji.nvim/commit/af478c66ba5f421e5b4fc7269bbfc6c728f55e28))
+* Auto-detect plugin installation directory ([0045783](https://github.com/Allaman/emoji.nvim/commit/00457831ef53a631f5125ff3f2b8b9932020c994))
+* Requires Neovim &gt;=0.10 ([8cd6c87](https://github.com/Allaman/emoji.nvim/commit/8cd6c878d7bd3901bbd215627e44f8e4be71c016))
+
+
+### Bug Fixes
+
+* continue typing after inserted emoji ([a670274](https://github.com/Allaman/emoji.nvim/commit/a670274964d8dc08bbfcfe56a1bc9a2b79eac410))
+* lazy loading when actually needed ([dc29c1b](https://github.com/Allaman/emoji.nvim/commit/dc29c1bb88478cf78b4b991987550d9fed85ff02))
+
 ## [6.3.0](https://github.com/Allaman/emoji.nvim/compare/v6.2.0...v6.3.0) (2026-11-22)
 
 
