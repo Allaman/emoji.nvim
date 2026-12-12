@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.1.1](https://github.com/Allaman/emoji.nvim/compare/v7.1.0...v7.1.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* Use new vim.validate format ([6b61f4c](https://github.com/Allaman/emoji.nvim/commit/6b61f4c48faf2999929147a6dabbe49f49269436))
+
 ## [7.1.0](https://github.com/Allaman/emoji.nvim/compare/v7.0.0...v7.1.0) (2026-12-06)
 
 
