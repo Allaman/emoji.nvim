@@ -1,5 +1,5 @@
 *emoji.nvim.txt*
-                         For Neovim >= 0.10.0    Last change: 2026 December 06
+                         For Neovim >= 0.10.0    Last change: 2026 December 12
 
 ==============================================================================
 Table of Contents                               *emoji.nvim-table-of-contents*
