@@ -17,10 +17,8 @@ M.paths = {
 ---@param options? EmojiConfig
 function M.setup(options)
   local merged = vim.tbl_deep_extend("force", {}, M.options, options or {})
-  vim.validate({
-    enable_cmp_integration = { merged.enable_cmp_integration, "boolean" },
-    plugin_path = { merged.plugin_path, "string", true },
-  })
+  vim.validate("enable_cmp_integration", merged.enable_cmp_integration, "boolean")
+  vim.validate("plugin_path", merged.plugin_path, "string", true)
   M.options = merged
 end
 
