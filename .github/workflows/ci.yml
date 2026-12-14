@@ -8,17 +8,19 @@ on:
 jobs:
   tests:
     strategy:
+      fail-fast: false
       matrix:
         # os: [ubuntu-latest, windows-latest]
         os: [ubuntu-latest]
+        nvim: [v0.11.0, stable, nightly]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v7
-      - name: Install Neovim Nightly
+      - name: Install Neovim ${{ matrix.nvim }}
         uses: rhysd/action-setup-vim@v1
         with:
           neovim: true
-          version: nightly
+          version: ${{ matrix.nvim }}
       - name: Run Tests
         run: |
           nvim --version
@@ -34,7 +36,7 @@ jobs:
         uses: kdheepak/panvimdoc@main
         with:
           vimdoc: emoji.nvim
-          version: "Neovim >= 0.10.0"
+          version: "Neovim >= 0.11.0"
           demojify: true
           treesitter: true
       - name: Push changes

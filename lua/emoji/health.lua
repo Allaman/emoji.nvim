@@ -19,10 +19,10 @@ M.check = function()
 
   vim.health.start("emoji.nvim")
 
-  if utils.is_neovim_version_satisfied(10) then
-    vim.health.ok("Neovim >= 0.10.0")
+  if utils.is_neovim_version_satisfied(11) then
+    vim.health.ok("Neovim >= 0.11.0")
   else
-    vim.health.error("Neovim >= 0.10.0 is required")
+    vim.health.error("Neovim >= 0.11.0 is required")
   end
 
   check_data_file("Emoji", utils.get_emoji_data_path())
