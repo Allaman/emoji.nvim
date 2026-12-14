@@ -1,5 +1,16 @@
 # Changelog
 
+## [8.0.0](https://github.com/Allaman/emoji.nvim/compare/v7.1.1...v8.0.0) (2026-12-14)
+
+
+### ⚠ BREAKING CHANGES
+
+* Require at least Neovim >= 0.11
+
+### Features
+
+* Require at least Neovim &gt;= 0.11 ([d2db18b](https://github.com/Allaman/emoji.nvim/commit/d2db18bd88b2acc15918ff30e7ae02eccc1033a4))
+
 ## [7.1.1](https://github.com/Allaman/emoji.nvim/compare/v7.1.0...v7.1.1) (2026-12-12)
 
 
